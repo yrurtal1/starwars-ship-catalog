@@ -116,3 +116,4 @@ foreach ($photos as $name => $image) {
     $stmt->execute();
 }
 echo "Import complete!";
+
